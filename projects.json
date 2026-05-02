@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Zepto E-commerce Data Analysis",
+    "category": "SQL Project",
+    "image": "zepto-project.jpg",
+    "domain": "Domain/Function: Ecommerce",
+    "description": "Inventory and pricing analysis using PostgreSQL to optimize stock and revenue.",
+    "tools": ["SQL", "PostgreSQL"],
+    "github": "https://github.com/sandysantoo/Zepto-E-commerce-SQL-Data-Analysis-Project",
+    "live": "#"
+  },
+  {
+    "title": "Student Performance Analytics Dashboard",
+    "category": "Excel Project",
+    "image": "student-performance.jpg",
+    "domain": "Domain/Function: Education / ETL",
+    "description": "Multi-faceted dashboard for Teachers, Parents, and Students. Uses advanced Excel formulas and ETL processes to identify learning gaps.",
+    "tools": ["MS Excel", "Advanced Formulas", "Data Validation", "ETL"],
+    "github": "https://github.com/sandysantoo/Student-Performance-Analytics-Dashboard",
+    "live": "#"
+  },
+  {
+    "title": "Banking Risk & Customer Analysis",
+    "category": "Python / Power BI",
+    "image": "banking-analysis.jpg",
+    "domain": "Domain/Function: Banking / Risk",
+    "description": "Risk analytics project using Python for data cleaning and Power BI for DAX-driven KPI dashboards. Features income segmentation and nationality-based risk exposure analysis.",
+    "tools": ["Python", "Power BI", "DAX", "Financial Modeling"],
+    "github": "https://github.com/sandysantoo/Banking-Risk-Customer-Analysis",
+    "live": "#"
+  }
+]

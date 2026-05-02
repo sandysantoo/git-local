@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santhosh Kumar S | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">WELCOME</div>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li> 
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#certificates">Certificates</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <div class="hero-flex">
+                <div class="hero-content">
+                    <h1>Hello, I am <br><span class="highlight">Santhosh Kumar S</span></h1>
+                    <p class="tagline">Data/Business Analyst</p>
+                    <a href="resume.pdf" class="btn-primary" download>Download CV <i class="fas fa-download"></i></a>
+                </div>
+                <div class="hero-image">
+                    <img src="my-photo.jpg" alt="Santhosh Kumar S">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="section bg-white">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-flex">
+                <div class="about-text">
+                    <p class="about-lead">I’m interested in solving business problems using data, technology, and analytical thinking.</p>
+                    
+                    <p>Through my projects and work, I’ve gained experience in working with data, building insights, and supporting data-driven decisions. I enjoy exploring datasets, identifying patterns, and turning information into meaningful insights for businesses.</p>
+
+                    <div class="core-skills-line">
+                        <strong>Core Skills:</strong> Python • Power BI • SQL • Cloud (GCP, AWS, Azure) • Excel • Problem Solving
+                    </div>
+
+                    <p>I’m interested in opportunities across data, analytics, engineering, product, and technology-driven roles where I can contribute to building better systems, insights, and decisions.</p>
+                    
+                    <p>Always open to learning, collaboration, and meaningful conversations around data and technology.</p>
+                </div>
+            </div>
+            
+            <div class="counter-grid">
+                <div class="counter-card">
+                    <i class="fas fa-file-excel"></i>
+                    <div class="counter-text">
+                        <h3>2</h3>
+                        <p>Excel Project</p>
+                    </div>
+                </div>
+                <div class="counter-card">
+                    <i class="fas fa-chart-bar"></i>
+                    <div class="counter-text">
+                        <h3>1</h3>
+                        <p>PowerBI Projects</p>
+                    </div>
+                </div>
+                <div class="counter-card">
+                    <i class="fas fa-database"></i>
+                    <div class="counter-text">
+                        <h3>1</h3>
+                        <p>SQL Projects</p>
+                    </div>
+                </div>
+                <div class="counter-card">
+                    <i class="fab fa-python"></i>
+                    <div class="counter-text">
+                        <h3>1</h3>
+                        <p>Python Project</p>
+                    </div>
+                </div>
+            </div>
+
+            <h2 class="section-title">Skills.</h2>
+            <div class="skills-container">
+                <span class="skill-tag">SQL</span>
+                <span class="skill-tag">Excel</span>
+                <span class="skill-tag">Power BI</span>
+                <span class="skill-tag">Python - Pandas</span>
+                <span class="skill-tag">Statistics</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section bg-white">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div id="project-grid" class="project-grid"></div>
+        </div>
+    </section>
+
+    <section id="certificates" class="section">
+        <div class="container">
+            <h2 class="section-title">Awards & Certificates</h2>
+            <div class="certificate-grid-v2">
+                <div class="cert-item-v2">
+                    <img src="sql-cert-thumb.jpg" alt="SQL Certificate" class="cert-thumbnail" onclick="openModal('sql-full.jpg')">
+                    <div class="cert-info-v2">
+                        <h3>SQL (Intermediate)</h3>
+                        <p>HackerRank</p>
+                    </div>
+                </div>
+                <div class="cert-item-v2">
+                    <img src="databricks-cert-thumb.jpg" alt="Databricks Certificate" class="cert-thumbnail" onclick="openModal('databricks-full.jpg')">
+                    <div class="cert-info-v2">
+                        <h3>Data Engineering + GenAI</h3>
+                        <p>Databricks</p>
+                    </div>
+                </div>
+                <div class="cert-item-v2">
+                    <img src="anthropic-cert-thumb.jpg" alt="Anthropic Certificate" class="cert-thumbnail" onclick="openModal('anthropic-full.jpg')">
+                    <div class="cert-info-v2">
+                        <h3>Claude Code in Action</h3>
+                        <p>Anthropic</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="certModal" class="modal">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <img id="modalImage" src="" class="modal-content-image">
+    </div>
+
+    <footer id="contact" class="footer">
+        <div class="container">
+            <h2>Contact</h2>
+            <p>Feel free to get in touch for opportunities or collaborations.</p>
+            <div class="contact-info">
+                <p><i class="fas fa-envelope"></i> santhoshkumar.saravannan@gmail.com</p>
+                <div class="social-icons">
+                    <a href="https://www.linkedin.com/in/santhoshkumaranalyst/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/sandysantoo/SanthoshKumar" target="_blank"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
